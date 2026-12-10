@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="286" viewBox="0 0 860 286" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-<rect width="860" height="286" rx="14" fill="#06070f"/>
-<rect x="1" y="1" width="858" height="284" rx="13" fill="#0a0b1a" stroke="#18e0ff" stroke-opacity="0.3"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="312" viewBox="0 0 860 312" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect width="860" height="312" rx="14" fill="#06070f"/>
+<rect x="1" y="1" width="858" height="310" rx="13" fill="#0a0b1a" stroke="#18e0ff" stroke-opacity="0.3"/>
 <rect x="1" y="1" width="858" height="40" rx="13" fill="#0c0c1e"/>
 <circle cx="24" cy="21" r="6" fill="#ff2e97"/>
 <circle cx="46" cy="21" r="6" fill="#fcee0a"/>
@@ -13,13 +13,14 @@
 <text x="22" y="122" font-size="14" fill="#18e0ff">balalaika@dev</text>
 <text x="131" y="122" font-size="14" fill="#6e79a8">~ $ </text>
 <text x="165" y="122" font-size="14" fill="#ccd6f0">cat now.txt</text>
-<text x="22" y="148" font-size="14" fill="#fcee0a">→ currently: building out the portfolio — Runi OSINT &amp; osintkit</text>
+<text x="22" y="148" font-size="14" fill="#fcee0a">→ currently: building in runi-os</text>
 <text x="22" y="174" font-size="14" fill="#18e0ff">balalaika@dev</text>
 <text x="131" y="174" font-size="14" fill="#6e79a8">~ $ </text>
-<text x="165" y="174" font-size="14" fill="#ccd6f0">tail -n 1 activity.log</text>
-<text x="22" y="200" font-size="14" fill="#6e79a8">  created branch in runi-os</text>
-<text x="22" y="226" font-size="14" fill="#18e0ff">balalaika@dev</text>
-<text x="131" y="226" font-size="14" fill="#6e79a8">~ $ </text>
-<text x="165" y="226" font-size="14" fill="#ff2e97">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></text>
-<text x="22" y="272" font-size="10" fill="#6e79a8" letter-spacing="1">updated 2026-12-09 10:54 UTC · auto-generated from GitHub activity</text>
+<text x="165" y="174" font-size="14" fill="#ccd6f0">tail -n 2 activity.log</text>
+<text x="22" y="200" font-size="14" fill="#6e79a8">  opened PR #4 in runi-os</text>
+<text x="22" y="226" font-size="14" fill="#6e79a8">  created branch in runi-os</text>
+<text x="22" y="252" font-size="14" fill="#18e0ff">balalaika@dev</text>
+<text x="131" y="252" font-size="14" fill="#6e79a8">~ $ </text>
+<text x="165" y="252" font-size="14" fill="#ff2e97">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></text>
+<text x="22" y="298" font-size="10" fill="#6e79a8" letter-spacing="1">updated 2026-12-10 02:47 UTC · auto-generated from GitHub activity</text>
 </svg>

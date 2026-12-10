@@ -5,7 +5,7 @@
 <!-- LEGEND:START -->
 <p align="center">
   <sub>contacts — click to open</sub><br>
-  🟢 <a href="https://github.com/BalalaikaDev/runi-os">runi-os</a> &nbsp;&nbsp; 🟡 <a href="https://github.com/BalalaikaDev/BalalaikaDev">BalalaikaDev</a> &nbsp;&nbsp; 🔴 <a href="https://github.com/BalalaikaDev/Ceddar_Shipping">Ceddar_Shipping</a> &nbsp;&nbsp; 🔵 <a href="https://github.com/BalalaikaDev/osintkit">osintkit</a> &nbsp;&nbsp; 🟠 <a href="https://github.com/BalalaikaDev/kindle-ai-export">kindle-ai-export</a>
+  🟡 <a href="https://github.com/BalalaikaDev/runi-os">runi-os</a> &nbsp;&nbsp; 🟢 <a href="https://github.com/BalalaikaDev/BalalaikaDev">BalalaikaDev</a> &nbsp;&nbsp; 🔴 <a href="https://github.com/BalalaikaDev/Ceddar_Shipping">Ceddar_Shipping</a> &nbsp;&nbsp; 🔵 <a href="https://github.com/BalalaikaDev/osintkit">osintkit</a> &nbsp;&nbsp; 🟠 <a href="https://github.com/BalalaikaDev/kindle-ai-export">kindle-ai-export</a>
 </p>
 <!-- LEGEND:END -->
 
