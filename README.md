@@ -27,7 +27,8 @@
 </p>
 
 <p align="center">
-  <b>💼 Open to working-student, internship &amp; data/BI roles — remote, or on-site in Finland 🇫🇮 / Germany 🇩🇪</b>
+  <b>💼 Available for small Power BI &amp; Excel automation projects — remote, EN / DE</b><br>
+  <sub>Also open to working-student, internship &amp; BI roles in Finland 🇫🇮, Germany 🇩🇪 or remote</sub>
 </p>
 
 <p align="center">
@@ -48,7 +49,7 @@ Alongside the BI work I build full-stack software — the kind most analysts don
 
 ### Currently
 
-Studying Electrical &amp; Automation Engineering, and building out this GitHub as the code-side companion to the data work. Open to **working-student, internship, and data/BI roles** — remote, or on-site in Finland or Germany.
+Studying Electrical &amp; Automation Engineering, and building out this GitHub as the code-side companion to the data work. Taking on **small Power BI and Excel automation projects** alongside my studies.
 
 <!-- NOW:START -->
 <p align="center">
@@ -64,15 +65,21 @@ Studying Electrical &amp; Automation Engineering, and building out this GitHub a
 | --- | --- |
 | **[runi-os](https://github.com/BalalaikaDev/runi-os)** | Self-hosted OSINT &amp; data platform — 45+ intelligence sources fused into one provenance-tracked Neo4j graph, an AI investigation engine, and a modular dashboard. `Python` · ★1 |
 | **[BalalaikaDev](https://github.com/BalalaikaDev/BalalaikaDev)** | This profile itself — the radar banner, live "now" card and this very table all regenerate from GitHub on a schedule. `Python` |
-| **[Ceddar_Shipping](https://github.com/BalalaikaDev/Ceddar_Shipping)** | — `Python` |
+| **[Ceddar_Shipping](https://github.com/BalalaikaDev/Ceddar_Shipping)** | A small Python course played as a shipping game: each mission is a failing test to make pass, from functions up to graphs and APIs. `Python` |
 | **[kindle-ai-export](https://github.com/BalalaikaDev/kindle-ai-export)** | Export any Kindle book you own as text, PDF, EPUB, or as a custom, AI-narrated audiobook. 🔥 fork |
-| **[osintkit](https://github.com/BalalaikaDev/osintkit)** | — `Python` |
+| **[osintkit](https://github.com/BalalaikaDev/osintkit)** | One async Python interface to 21 public data sources, with a shared result format and offline tests. `Python` |
 | _data pipeline_ | _Coming soon — an automated, self-refreshing analytics pipeline (ingest → model → forecast → dashboard)._ |
 <!-- PROJECTS:END -->
 
 ### Hire me
 
-I'm looking for working-student, internship, and data/BI roles (remote, or on-site in Finland / Germany). The fastest way to reach me:
+I take on small fixed-price projects, in English or German:
+
+- **Excel to Power BI** — a report you rebuild by hand becomes one that updates itself
+- **Repairs** — wrong totals, slow pages, failing refreshes, DAX and data models
+- **Monthly upkeep** — keeping reports running when source files change
+
+I'm also open to working-student, internship and BI roles in Finland, Germany or remote. The fastest way to reach me:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/darius-genkinger-714564329/">

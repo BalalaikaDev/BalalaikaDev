@@ -29,6 +29,10 @@ OVERRIDES = {
                "engine, and a modular dashboard.",
     "BalalaikaDev": "This profile itself — the radar banner, live \"now\" card and "
                     "this very table all regenerate from GitHub on a schedule.",
+    "Ceddar_Shipping": "A small Python course played as a shipping game: each mission is "
+                       "a failing test to make pass, from functions up to graphs and APIs.",
+    "osintkit": "One async Python interface to 21 public data sources, with a shared "
+                "result format and offline tests.",
 }
 # Rows always appended after the live repos.
 PINNED_EXTRA = [
